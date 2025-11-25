@@ -1,0 +1,141 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Bootstrap Page</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrat.min.js"></script>
+
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center">Welcome to My Landing Page</h1>
+        <p class="text-center text-muted">A mini project using Bootstrap</p>
+    </div>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+<section class="hero-section d-flex align-items-center justify-content-center">
+    <div class="text-center text-white">
+        <h1>Welcome to My Landing Page</h1>
+        <p>Beautiful background using Bootstrap + CSS</p>
+    </div>
+</section>
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h2>About Us</h2>
+          <p>We offer a diverse range of delectable dishes crafted from the freshest, highest-quality ingredients. Whether you're craving the warm embrace of classic comfort food, the bold flavors of global cuisine, or something adventurous and innovative, our menu has something to satisfy every palate. From hearty, satisfying meals to light, refreshing options, each dish is thoughtfully prepared to offer a delightful experience. We take pride in using seasonal ingredients and locally-sourced produce, ensuring that every bite is not only delicious but also nourishing. Whether you're enjoying a casual meal with friends, a special family gathering, or a romantic dinner, our menu is designed to offer something for everyone—bringing you closer to the joy of good food and great company.</p>
+        </div>
+        <div class="col-md-6">
+          <img src="image/dish1.jpg"
+          
+           class="img-fluid" alt="About Us">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Menu</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="image/burger.jpeg" class="card-img-top" alt="Dish 1" width="150px" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Cheese Burger</h5>
+              <p class="card-text">A cheeseburger is a hamburger with one or more slices of melted cheese on top of the meat patty, added near the end of the cooking time.</p>
+              <p class="card-text"><strong>₱150</strong></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="image/chicken.jpeg" class="card-img-top" alt="Dish 2" width="150px" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">Fried Chicken</h5>
+              <p class="card-text">Fried chicken is a beloved dish characterized by its crispy, golden-brown exterior and juicy, tender meat, often seasoned to perfection.</p>
+              <p class="card-text"><strong>₱200</strong></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="image/fries.jpeg" class="card-img-top" alt="Dish 3" width="150px" height="300px">
+            <div class="card-body">
+              <h5 class="card-title">French Fries</h5>
+              <p class="card-text">French fries are deep-fried potato strips that are crispy on the outside and soft on the inside, often served as a side dish or snack, and enjoyed worldwide in various forms and flavors.</p>
+              <p class="card-text"><strong>₱100</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+          <h2 class="text-center mb-4">Contact Us</h2>
+          <p class="text-center">Feel free to reach out to us for any inquiries or reservations!</p>
+          <div class="row">
+            <div class="col-md-6">
+              <p><strong>Address:</strong> Hillside, Baguio City in the Philippines</p>
+              <p><strong>Phone:</strong> 09776342328</p>
+              <p><strong>Email:</strong> 20255553@s.ubaguio.edu</p>
+            </div>
+            <div class="col-md-6">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </
+  </section>
+  
+</body>
+</html>
